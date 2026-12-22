@@ -1,4 +1,4 @@
-# Shafed Billi
+
 
 <div align="center">
   <p><strong>A component-first Discord music bot powered by Lavalink.</strong></p>
